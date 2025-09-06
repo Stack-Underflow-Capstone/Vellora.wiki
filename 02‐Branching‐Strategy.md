@@ -5,7 +5,7 @@ This page defines **what each branch is for**, **when it’s used**, and **what 
 <p align="center"><b> main -> QA -> dev -> feature/chore/bug/hotfix </b></p>
 
 Version Control Diagram
-<img width="1326" height="500" alt="image" src="https://github.com/user-attachments/assets/984fe119-1304-4937-bf2a-45d05359864e" />
+<img width="1326" height="450" alt="image" src="https://github.com/user-attachments/assets/984fe119-1304-4937-bf2a-45d05359864e" />
 
 
 ## Branches (Purpose & Rules)
