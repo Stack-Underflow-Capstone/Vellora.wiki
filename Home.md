@@ -1,5 +1,4 @@
-# Velora - Documentation
-Welcome to our project wiki!  
+Welcome to Velora's wiki!  
 This is the central place for documentation, architecture diagrams, and team feature docs.
 
 ## Contents
