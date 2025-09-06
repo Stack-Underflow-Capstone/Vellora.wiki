@@ -8,7 +8,7 @@ Each team member is responsible for documenting their assigned feature.
 
 ## Feature Page Template
 
-When documenting your feature, create a new page named `03-Features/Feature-Name` and use this structure:
+When documenting your feature, create a new page named `03-Feature-Name` and use this structure:
 
 ### Feature Name
 **Owner:** (Your name)  
