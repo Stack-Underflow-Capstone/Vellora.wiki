@@ -4,7 +4,7 @@ This is the central place for documentation, architecture diagrams, and team fea
 
 ## Contents
 ### 01 - Architecture
-- [System Architecture](01-Architecture/System-Architecture)
+- [System Architecture](https://github.com/Stack-Underflow-Capstone/Velora/wiki/01%E2%80%90System%E2%80%90Architecture)
 - [Diagrams](01-Architecture/Diagrams)
 - [Design Decisions (ADRs)](01-Architecture/Design-Decisions)
 
