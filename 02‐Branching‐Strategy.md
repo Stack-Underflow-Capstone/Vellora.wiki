@@ -1,5 +1,3 @@
-# 02-Branching-Strategy
-
 This page defines **what each branch is for**, **when it’s used**, and **what can merge into it**. It also clarifies what counts as a `feature`, `bugfix`, `chore`, and `hotfix`.
 
 <p align="center"><b> main -> QA -> dev -> feature/chore/bug/hotfix </b></p>
