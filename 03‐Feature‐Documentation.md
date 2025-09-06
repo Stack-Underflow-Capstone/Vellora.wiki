@@ -34,5 +34,5 @@ Brief description of what this feature does and why it exists.
 ### Testing
 - Unit tests (what’s covered)
 
-### Open Issues / Future Work
+### Issues
 - Known issues
