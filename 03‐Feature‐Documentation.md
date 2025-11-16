@@ -4,6 +4,7 @@ Each team member is responsible for documenting their assigned feature.
 
 ## Features
 - [R2 – Mileage Reimbursement Calculation BE](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/03%E2%80%90R2%E2%80%90Mileage%E2%80%90Reimbursement%E2%80%90Calculation%E2%80%90BE) 
+- [R3 – Prompting for Trip Details BE](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/03%E2%80%90R3%E2%80%90Prompting%E2%80%90for%E2%80%90Trip%E2%80%90Details%E2%80%90BE)
 
 
 ## Feature Page Template
