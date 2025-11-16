@@ -13,4 +13,4 @@ This is the central place for documentation, architecture diagrams, and team fea
 
 ### 03 - Features
 - [Feature Documentation](https://github.com/Stack-Underflow-Capstone/Velora/wiki/03%E2%80%90Feature%E2%80%90Documentation)  
-  - - [R2 – Mileage Reimbursement Calculation BE](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/03%E2%80%90R2%E2%80%90Mileage%E2%80%90Reimbursement%E2%80%90Calculation%E2%80%90BE) 
+  - [R2 – Mileage Reimbursement Calculation BE](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/03%E2%80%90R2%E2%80%90Mileage%E2%80%90Reimbursement%E2%80%90Calculation%E2%80%90BE) 
