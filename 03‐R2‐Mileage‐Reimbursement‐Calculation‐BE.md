@@ -3,8 +3,6 @@ This feature controls how mileage reimbursement rates are configured, stored, va
 
 **Owner:** Aseel Shaheen
 
----
-
 ## Overview
 Mileage reimbursement is determined using **Rate Customizations** (mileage tables) and **Rate Categories** (rows inside the table).  
 Each category defines a `cost_per_mile` that is used in the formula:
