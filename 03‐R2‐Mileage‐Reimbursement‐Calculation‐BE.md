@@ -1,4 +1,3 @@
-
 This feature controls how mileage reimbursement rates are configured, stored, validated, and applied across all trip workflows
 
 **Owner:** Aseel Shaheen
@@ -43,7 +42,6 @@ Mileage rate selection directly affects trip totals during:
 ### [Class Diagram](https://drive.google.com/file/d/1ogGmX-e7VcCy8nKRdkOEO6jhOOqC4fwe/view?usp=sharing)
 <img width="2200" height="900" alt="Sprint2_Class_Diagram drawio (1)" src="https://github.com/user-attachments/assets/b47beb9c-840e-4201-8a6a-63b374107910" />
 
-
 ### IRS Customization Handling
 - IRS standard rates belong to system user: `system@irs.gov`
 - Users **can read** IRS custom rates
@@ -77,10 +75,9 @@ Create a new mileage rate table.
 201 Created
 {
   "id": "96c4f8c3-8e1e-4e1f-ae32-22a342fae81c",
-  "user_id": "d71a...",
   "name": "Company Rates 2025",
-  "description": "Corporate reimbursement policy",
-  "year": 2025
+  "year": 2025,
+  "created_at": "2025-02-01T18:22:11Z"
 }
 ```
 
@@ -102,12 +99,14 @@ Fetches all customizations for the authenticated user.
   {
     "id": "...",
     "name": "IRS 2025 Standard Rate",
-    "year": 2025
+    "year": 2025,
+    "created_at": "2025-01-02T12:00:00Z"
   },
   {
     "id": "...",
     "name": "Company Rates 2024",
-    "year": 2024
+    "year": 2024,
+    "created_at": "2024-05-15T10:44:00Z"
   }
 ]
 ```
@@ -120,6 +119,17 @@ Fetches all customizations for the authenticated user.
 | Param | Type | Required | Notes |
 |--------|-------|----------|--------|
 | customization_id | UUID | Yes | Must belong to user OR be IRS |
+
+### Example Response
+```
+200 OK
+{
+  "id": "...",
+  "name": "Company Rates 2025",
+  "year": 2025,
+  "created_at": "2025-02-01T18:22:11Z"
+}
+```
 
 ### Errors
 ```
@@ -177,8 +187,8 @@ Update multiple fields:
 {
   "id": "...",
   "name": "Updated Rate Table",
-  "description": "Updated notes",
-  "year": 2026
+  "year": 2026,
+  "created_at": "2025-02-01T18:22:11Z"
 }
 ```
 
@@ -189,6 +199,7 @@ Update multiple fields:
 400 IRS standard rates cannot be modified
 404 Customization not found
 ```
+
 ---
 
 ## DELETE /rate-customizations/{customization_id}
@@ -240,6 +251,7 @@ Create a new category inside the selected customization.
   "id": "59a7...",
   "name": "Business",
   "cost_per_mile": 0.67,
+  "created_at": "2025-02-01T18:30:10Z",
   "rate_customization_id": "96c4..."
 }
 ```
@@ -271,12 +283,16 @@ Returns all categories defined under the specified rate customization.
   {
     "id": "...",
     "name": "Business",
-    "cost_per_mile": 0.67
+    "cost_per_mile": 0.67,
+    "created_at": "2025-02-01T18:30:10Z",
+    "rate_customization_id": "UUID"
   },
   {
     "id": "...",
     "name": "Medical",
-    "cost_per_mile": 0.20
+    "cost_per_mile": 0.20,
+    "created_at": "2025-02-01T18:31:20Z",
+    "rate_customization_id": "UUID"
   }
 ]
 ```
@@ -304,7 +320,9 @@ Retrieves a single rate category.
 {
   "id": "...",
   "name": "Business",
-  "cost_per_mile": 0.67
+  "cost_per_mile": 0.67,
+  "created_at": "2025-02-01T18:30:10Z",
+  "rate_customization_id": "UUID"
 }
 ```
 
@@ -364,7 +382,9 @@ Update both:
 {
   "id": "...",
   "name": "Premium Business",
-  "cost_per_mile": 0.75
+  "cost_per_mile": 0.75,
+  "created_at": "2025-02-01T18:30:10Z",
+  "rate_customization_id": "UUID"
 }
 ```
 
@@ -414,7 +434,7 @@ trip.reimbursement_rate = category.cost_per_mile
 trip.mileage_reimbursement_total = miles * reimbursement_rate
 ```
 
-### When editing a trip
+### When editing a trip  
 If miles or rate category change:
 ```
 Recalculate total
@@ -430,4 +450,3 @@ Testing for this feature has already been completed, including validation logic,
 
 ## Known Issues / Notes
 - IRS mileage rates must be updated manually each year to reflect the latest official government rates. 
-
