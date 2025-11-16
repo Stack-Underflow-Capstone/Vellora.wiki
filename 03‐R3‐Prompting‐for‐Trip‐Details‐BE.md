@@ -254,25 +254,46 @@ Edit an existing trip.
 | trip_id | UUID | Yes | Must belong to the user |
 
 ### Request Body (EditTripDTO)
-Possible fields:
+Possible fields (all optional):
+
+Update only purpose:
 ```
 {
-  "purpose": "Updated",
+  "purpose": "Updated meeting"
+}
+```
+
+Update only miles:
+```
+{
+  "miles": 10.5
+}
+```
+
+Update category + customization:
+```
+{
+  "rate_customization_id": "uuid",
+  "rate_category_id": "uuid"
+}
+```
+
+Or multiple:
+```
+{
   "vehicle": "Honda Civic",
-  "miles": 12.0,
-  "rate_customization_id": "...",
-  "rate_category_id": "..."
+  "miles": 12.0
 }
 ```
 
 ### Field Requirements
 | Field | Rules |
 |--------|--------|
-| purpose | Optional |
-| vehicle | Optional |
-| miles | Optional; must be ≥ 0 |
-| rate_customization_id | Optional; must belong to user |
-| rate_category_id | Optional; must belong to customization |
+| purpose | Optional; updated **if provided** |
+| vehicle | Optional; updated **if provided** |
+| miles | Optional; must be ≥ 0 **if provided** |
+| rate_customization_id | Optional; must belong to user **if provided** |
+| rate_category_id | Optional; must belong to customization **if provided** |
 
 ### Behavior
 - Updating miles triggers reimbursement recalculation  
