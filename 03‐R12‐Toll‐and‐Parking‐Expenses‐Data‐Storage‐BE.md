@@ -43,7 +43,9 @@ This feature ensures:
 ---
 
 ## Architecture & Design
-TO BE ADDED
+
+### [Class Diagram](https://drive.google.com/file/d/1ogGmX-e7VcCy8nKRdkOEO6jhOOqC4fwe/view?usp=sharing)
+<img width="2200" height="900" alt="Sprint2_Class_Diagram drawio (1)" src="https://github.com/user-attachments/assets/b47beb9c-840e-4201-8a6a-63b374107910" />
 
 ### Expense Rules
 - Each trip can only have **one expense per type**  
