@@ -1,5 +1,3 @@
-# R13 – Generate Reports
-
 This feature defines how a user generates, retrieves, retries, regenerates, downloads, and deletes reimbursement reports. Reports aggregate trips and expenses within a specified date range and produce a fully formatted PDF suitable for email submission or printing.
 
 **Owner:** Aseel Shaheen
