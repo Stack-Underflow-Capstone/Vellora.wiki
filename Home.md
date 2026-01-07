@@ -5,8 +5,6 @@ This is the central place for documentation, architecture diagrams, and team fea
 ### 01 - Architecture
 - [System Architecture](https://github.com/Stack-Underflow-Capstone/Velora/wiki/01%E2%80%90System%E2%80%90Architecture)
   - [NF4 – Audit Trail and Logging](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/01%E2%80%90NF4%E2%80%90Audit%E2%80%90Trail%E2%80%90and%E2%80%90Logging)
-- [Diagrams](https://github.com/Stack-Underflow-Capstone/Velora/wiki/01%E2%80%90Diagrams)
-- [Design Decisions (ADRs)](https://github.com/Stack-Underflow-Capstone/Velora/wiki/01%E2%80%90Design%E2%80%90Decisions)
 
 ### 02 - Conventions
 - [Branching Strategy](https://github.com/Stack-Underflow-Capstone/Velora/wiki/02%E2%80%90Branching%E2%80%90Strategy)
