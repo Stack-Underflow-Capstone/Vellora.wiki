@@ -3,7 +3,7 @@ This feature controls the automatic live tracking mechanics implemented via a ho
 **Owner**: Kyilee Bell
 
 ## Overview
-Automatic Mileage Tracking is done via device's GPS. A background task called `background_location_tracking` extracts the coordinates from the GPS into a string, and adds the Location objects to an array called `recent. Each time the task is called, the current coordinates are added to the string, and is consistently checked to see if the user has stopped moving at a drive speed, and automatically stops tracking. 
+Automatic Mileage Tracking is done via device's GPS. A background task called `background_location_tracking` extracts the coordinates from the GPS into a string, and adds the Location objects to an array called `recentLocations`. Each time the task is called, the current coordinates are added to the string, and is consistently checked to see if the user has stopped moving at a drive speed, and automatically stops tracking. 
 
 This feature ensures:
 - Accurate live location tracking via GPS
