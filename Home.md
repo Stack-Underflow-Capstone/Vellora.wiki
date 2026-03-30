@@ -12,6 +12,7 @@ This is the central place for documentation, architecture diagrams, and team fea
 
 ### 03 - Features
 - [Feature Documentation](https://github.com/Stack-Underflow-Capstone/Velora/wiki/03%E2%80%90Feature%E2%80%90Documentation)  
+  - [R01 - Automatic Mileage Collection FE](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/03%E2%80%90R01%E2%80%90Automatic%E2%80%90Mileage%E2%80%90Collection)
   - [R02 – Mileage Reimbursement Calculation BE](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/03%E2%80%90R02%E2%80%90Mileage%E2%80%90Reimbursement%E2%80%90Calculation%E2%80%90BE) 
   - [R03 – Prompting for Trip Details BE](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/03%E2%80%90R03%E2%80%90Prompting%E2%80%90for%E2%80%90Trip%E2%80%90Details%E2%80%90BE)
   - [R07 – Common Places BE](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/03%E2%80%90R07%E2%80%90Routine-Common-Places)
