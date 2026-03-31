@@ -2,7 +2,7 @@
 
 ## Overview
 
-This feature provides a monthly analytics dashboard through the Web Portal, allowing users to view trip category breakdowns, total miles driven, and grand total reimbursement for any month of the current year. It enables quick insights into trip data without generating a full PDF report.
+This feature provides the backend functionality for the monthly analytics dashboard through the Web Portal and mobile app, allowing users to view trip category breakdowns, total miles driven, and grand total reimbursement for any month of the current year. It enables quick insights into trip data without generating a full PDF report.
 
 This feature ensures:
 
@@ -109,5 +109,5 @@ Testing has been completed across three layers with comprehensive unit tests:
 
 ## Known Issues / Notes
 
-- The analytics endpoint always scopes to the **current year** — it does not support querying past years
+- The analytics endpoint always scopes to the **current year** for a quick breakdown — use the pdf report builder to query past years
 - The endpoint reuses [ReportDataBuilder](cci:2://file:///c:/VisualStudio/Velora/backend/app/modules/reports/data_builder.py:48:0-139:9) by constructing a temporary [Report](cci:2://file:///c:/VisualStudio/Velora/backend/app/modules/reports/models.py:16:0-32:73) object; no report is persisted to the database
