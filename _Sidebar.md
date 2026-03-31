@@ -12,6 +12,7 @@
   - [[R02 Mileage Reimbursement Calculation|03‐R02‐Mileage‐Reimbursement‐Calculation‐BE]]
   - [[R03 Prompting for Trip Details (BE)|03‐R03‐Prompting‐for‐Trip‐Details‐BE]]
   - [[R05 Currency Conversion (FE)|03‐R05‐Currency‐Conversion‐FE]]
+  - [[R07 Common Places (FE)|03‐R07‐Common‐Places‐FE]]
   - [[R08 Calendar Integration (FE)|03‐R08‐Calendar‐Integration‐FE]]
   - [[R12 Toll and Parking Expenses (FE)|03‐R12‐Toll‐and‐Parking‐Data‐Storage]]
   - [[R12 Toll and Parking Expenses|03‐R12‐Toll‐and‐Parking‐Expenses‐Data‐Storage‐BE]]
