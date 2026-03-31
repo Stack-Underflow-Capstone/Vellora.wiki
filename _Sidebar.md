@@ -11,6 +11,7 @@
   - [[R01 Automatic Mileage Collection|03‐R01‐Automatic‐Mileage‐Collection]]
   - [[R02 Mileage Reimbursement Calculation|03‐R02‐Mileage‐Reimbursement‐Calculation‐BE]]
   - [[R03 Prompting for Trip Details (BE)|03‐R03‐Prompting‐for‐Trip‐Details‐BE]]
+  - [[R03 Prompting for Trip Details (FE)|R03‐Prompting‐for‐Trip‐Details‐FE]]
   - [[R05 Currency Conversion (FE)|03‐R05‐Currency‐Conversion‐FE]]
   - [[R07 Common Places (FE)|03‐R07‐Common‐Places‐FE]]
   - [[R08 Calendar Integration (FE)|03‐R08‐Calendar‐Integration‐FE]]
