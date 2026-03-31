@@ -20,11 +20,11 @@ This is the central place for documentation, architecture diagrams, and team fea
   - [R07 – Common Places BE](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/03%E2%80%90R07%E2%80%90Routine-Common-Places)
   - [R07 - Common Places FE](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/03%E2%80%90R07%E2%80%90Common%E2%80%90Places%E2%80%90FE)
   - [R08 - Calendar Integration FE](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/03%E2%80%90R08%E2%80%90Calendar%E2%80%90Integration%E2%80%90FE)
+  - [R10 - AI Travel Agent FE](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/03%E2%80%90R10-AI-Travel-Agent)
   - [R12 - Toll and Parking Expenses Data Storage FE](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/03%E2%80%90R12%E2%80%90Toll%E2%80%90and%E2%80%90Parking%E2%80%90Data%E2%80%90Storage)
   - [R12 – Toll and Parking Expenses Data Storage BE](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/03%E2%80%90R12%E2%80%90Toll%E2%80%90and%E2%80%90Parking%E2%80%90Expenses%E2%80%90Data%E2%80%90Storage%E2%80%90BE)
   - [R13 – Generate Reports BE](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/03%E2%80%90R13%E2%80%90Generate%E2%80%90Reports%E2%80%90BE)
     - [R13 – Generate Reports Architecture](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/03%E2%80%90R13%E2%80%90Generate%E2%80%90Reports%E2%80%90Architecture)
   - [R14 - Trip Notifications FE](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/03%E2%80%90R14%E2%80%90Trip%E2%80%90Notifications%E2%80%90FE)
   - [R14 - Trip Notifications BE](https://github.com/Stack-Underflow-Capstone/Vellora/wiki/03%E2%80%90R14%E2%80%90Trip-Notifications-BE)
-
 
