@@ -8,7 +8,6 @@ Our login and register screens are how users get into the app. On login they ent
 
 **Requirements Covered**
 
-Replace the bullets below with your real requirement IDs from the SRS if your instructor wants them numbered.
 Users can log in with email and password. Users can register with name, email, and password (password at least 8 characters). Users can start Google sign-in from the login screen. After login or register succeeds, the user gets routed into the app with a token stored for later API calls.
 
 **Design / Architecture**
